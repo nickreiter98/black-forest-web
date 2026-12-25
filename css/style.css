@@ -121,13 +121,9 @@ p { margin: 0 0 14px; }
   box-shadow: 6px 6px 0 var(--ink);
   padding: 26px;
 }
-.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
 .block { margin-top: 36px; }
-.narrow { max-width: 760px; }
 .timeline { display: grid; gap: 22px; max-width: 760px; padding: 0; list-style: none; }
-.tags { font-family: var(--small); font-size: 20px; color: var(--timber); }
 .loot { margin: 0; padding-left: 20px; }
 .loot li { margin-bottom: 4px; }
 .todo { background: var(--gold); padding: 0 4px; font-family: var(--small); font-size: 20px; color: var(--ink); }
@@ -201,6 +197,13 @@ p { margin: 0 0 14px; }
 .pendulum { transform-origin: 52px 64px; animation: swing 2s ease-in-out infinite alternate; }
 @keyframes swing { from { transform: rotate(-12deg); } to { transform: rotate(12deg); } }
 
+/* ---------- timeline: date beside the entry on wide screens ---------- */
+@media (min-width: 640px) {
+  .timeline .card { display: grid; grid-template-columns: 210px 1fr; column-gap: 24px; align-items: start; }
+  .timeline .num { grid-row: 1 / span 2; margin-bottom: 0; }
+  .timeline h3, .timeline p { grid-column: 2; }
+}
+
 /* ---------- pantry ---------- */
 .pantry-item { display: flex; gap: 12px; align-items: flex-start; }
 .pantry-item .dot { width: 14px; height: 14px; background: var(--red); border: 3px solid var(--ink); flex: 0 0 auto; margin-top: 8px; }
@@ -224,13 +227,11 @@ p { margin: 0 0 14px; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 960px) {
-  .grid-3, .grid-4 { grid-template-columns: 1fr 1fr; }
   .grid-2 { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
   body { font-size: 17px; }
   .section { padding: 70px 0; }
-  .grid-3, .grid-4 { grid-template-columns: 1fr; }
   .hero { padding: 96px 0 180px; min-height: 84vh; }
   .cuckoo { display: none; }
   .nav { gap: 12px; }
