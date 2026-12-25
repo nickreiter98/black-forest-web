@@ -1,4 +1,4 @@
-"""The workshop-to-adopted story (issue #6): section order, navigation and names."""
+"""The resume layout: section order, navigation and names."""
 
 from __future__ import annotations
 
@@ -8,10 +8,10 @@ from pathlib import Path
 import pytest
 
 PAGES = ["index.html", "de/index.html"]
-SECTIONS = ["about", "services", "agencies", "experience", "expertise", "packages", "contact"]
+SECTIONS = ["experience", "expertise", "education", "contact"]
 NAV = {
-    "index.html": ["About", "Services", "Agencies", "Experience", "Packages", "Contact"],
-    "de/index.html": ["Über mich", "Leistungen", "Agenturen", "Erfahrung", "Pakete", "Kontakt"],
+    "index.html": ["Experience", "Skills", "Education", "Contact"],
+    "de/index.html": ["Erfahrung", "Kenntnisse", "Ausbildung", "Kontakt"],
 }
 EMPLOYERS = ["Exxeta", "Machine Learning Reply", "Goldmarie", "Senacor"]
 
@@ -27,7 +27,7 @@ def _section(text: str, ident: str) -> str:
 
 
 @pytest.mark.parametrize("page", PAGES)
-def test_sections_are_in_story_order(site_root: Path, page: str) -> None:
+def test_sections_are_in_resume_order(site_root: Path, page: str) -> None:
     text = _read(site_root, page)
     opening = re.findall(r"<section\b[^>]*>", text)
     assert 'class="hero"' in opening[0]
@@ -40,7 +40,7 @@ def test_nav_labels_and_targets(site_root: Path, page: str) -> None:
     assert match
     links = re.findall(r'<a href="#([^"]+)">([^<]+)</a>', match[0])
     assert [label for _, label in links] == NAV[page]
-    assert [target for target, _ in links] == [s for s in SECTIONS if s != "expertise"]
+    assert [target for target, _ in links] == SECTIONS
 
 
 @pytest.mark.parametrize("page", PAGES)
@@ -53,14 +53,16 @@ def test_employer_names_only_in_experience(site_root: Path, page: str) -> None:
 
 
 @pytest.mark.parametrize("page", PAGES)
-def test_step_package_and_tile_counts(site_root: Path, page: str) -> None:
+def test_entry_and_skill_counts(site_root: Path, page: str) -> None:
     text = _read(site_root, page)
-    assert _section(text, "services").count('class="card step"') == 4
     assert _section(text, "experience").count('class="card step"') == 5
-    assert _section(text, "expertise").count('class="card pantry-item"') == 8
-    packages = _section(text, "packages")
-    assert packages.count("<article") == 3
-    assert packages.count('<a href="#contact">') == 3
+    assert _section(text, "expertise").count("<li>") == 6
+    assert _section(text, "expertise").count('class="pantry-item"') == 7
+
+
+@pytest.mark.parametrize("page", PAGES)
+def test_education_is_present(site_root: Path, page: str) -> None:
+    assert "TU Berlin" in _section(_read(site_root, page), "education")
 
 
 @pytest.mark.parametrize("page", PAGES)
