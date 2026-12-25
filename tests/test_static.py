@@ -128,18 +128,52 @@ SCENES: dict[str, tuple[str, str | None, int]] = {
 }
 # Every colour used on the site before issue #4 (index.html and style.css).
 PALETTE = {
-    "#0f2418", "#1a1a14", "#1f4232", "#24513d", "#2a1c10", "#2c3e6b", "#2e5a48", "#3b2317",
-    "#3f6b5c", "#6b3d24", "#6b4423", "#7a1f2b", "#8a5a2b", "#b3122d", "#bfe0d6", "#dfe9e4",
-    "#e03a3a", "#f2b84b", "#f2c9a0", "#f3e6c4", "#f6d38a", "#fbf4e4", "#fff3c4", "#fff8e8",
+    "#0f2418",
+    "#1a1a14",
+    "#1f4232",
+    "#24513d",
+    "#2a1c10",
+    "#2c3e6b",
+    "#2e5a48",
+    "#3b2317",
+    "#3f6b5c",
+    "#6b3d24",
+    "#6b4423",
+    "#7a1f2b",
+    "#8a5a2b",
+    "#b3122d",
+    "#bfe0d6",
+    "#dfe9e4",
+    "#e03a3a",
+    "#f2b84b",
+    "#f2c9a0",
+    "#f3e6c4",
+    "#f6d38a",
+    "#fbf4e4",
+    "#fff3c4",
+    "#fff8e8",
 }
 # aria-label, role and aria-hidden attributes in index.html, in document order.
 ARIA_ATTRS = [
-    'aria-hidden="true"', 'aria-label="Nick Reiter, home"', 'aria-hidden="true"',
-    'aria-label="Main"', 'aria-label="Language"', 'aria-hidden="true"', 'role="img"',
-    'aria-label="A farmhouse window looking out on the forest"', 'aria-hidden="true"',
-    'aria-hidden="true"', 'aria-hidden="true"', 'role="list"', 'role="listitem"',
-    'role="listitem"', 'role="listitem"', 'role="listitem"', 'role="listitem"',
-    'aria-hidden="true"', 'aria-hidden="true"',
+    'aria-hidden="true"',
+    'aria-label="Nick Reiter, home"',
+    'aria-hidden="true"',
+    'aria-label="Main"',
+    'aria-label="Language"',
+    'aria-hidden="true"',
+    'role="img"',
+    'aria-label="A farmhouse window looking out on the forest"',
+    'aria-hidden="true"',
+    'aria-hidden="true"',
+    'aria-hidden="true"',
+    'role="list"',
+    'role="listitem"',
+    'role="listitem"',
+    'role="listitem"',
+    'role="listitem"',
+    'role="listitem"',
+    'aria-hidden="true"',
+    'aria-hidden="true"',
 ]
 HEX = re.compile(r"#[0-9a-fA-F]{6}\b")
 
@@ -198,9 +232,9 @@ def test_scene_viewbox_and_aspect_ratio_unchanged(site_root: Path) -> None:
 def test_scenes_have_more_detail_than_before(site_root: Path) -> None:
     scenes = _scenes(site_root)
     for name, _, before in SCENES.values():
-        assert scenes[name].elements > before * 1.5, (
-            f"{name} has {scenes[name].elements} elements, was {before}"
-        )
+        assert (
+            scenes[name].elements > before * 1.5
+        ), f"{name} has {scenes[name].elements} elements, was {before}"
 
 
 def test_scene_colours_come_from_existing_palette(site_root: Path) -> None:
