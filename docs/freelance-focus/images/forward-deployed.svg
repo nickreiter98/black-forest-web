@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d">
+  <title id="t">Forward-deployed engineering loop example</title>
+  <desc id="d">Four stages arranged in a loop: Shadow the work, Build in their tools, Measure on real cases, Hand over and train. An arrow returns from the last stage to the first. A bar below says the engineer works inside the customer team for a fixed period.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0f2418"/>
+    </marker>
+  </defs>
+  <rect width="800" height="400" fill="#dfe9e4"/>
+  <text x="400" y="36" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#0f2418">Forward-deployed: a loop inside the customer's team</text>
+
+  <g font-family="sans-serif" fill="#0f2418">
+    <rect x="60" y="80" width="230" height="90" rx="6" fill="#fff8e8" stroke="#0f2418" stroke-width="2"/>
+    <text x="175" y="115" text-anchor="middle" font-size="16" font-weight="bold">1 Shadow the work</text>
+    <text x="175" y="140" text-anchor="middle" font-size="12">sit with the people who do it</text>
+
+    <rect x="510" y="80" width="230" height="90" rx="6" fill="#fff8e8" stroke="#0f2418" stroke-width="2"/>
+    <text x="625" y="115" text-anchor="middle" font-size="16" font-weight="bold">2 Build in their tools</text>
+    <text x="625" y="140" text-anchor="middle" font-size="12">their systems, their data rules</text>
+
+    <rect x="510" y="210" width="230" height="90" rx="6" fill="#f2b84b" stroke="#0f2418" stroke-width="2"/>
+    <text x="625" y="245" text-anchor="middle" font-size="16" font-weight="bold">3 Measure on real cases</text>
+    <text x="625" y="270" text-anchor="middle" font-size="12">agreed metric, weekly demo</text>
+
+    <rect x="60" y="210" width="230" height="90" rx="6" fill="#fff8e8" stroke="#0f2418" stroke-width="2"/>
+    <text x="175" y="245" text-anchor="middle" font-size="16" font-weight="bold">4 Hand over and train</text>
+    <text x="175" y="270" text-anchor="middle" font-size="12">the team runs it without me</text>
+  </g>
+
+  <g stroke="#0f2418" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="292" y1="125" x2="508" y2="125"/>
+    <line x1="625" y1="172" x2="625" y2="208"/>
+    <line x1="508" y1="255" x2="292" y2="255"/>
+    <path d="M175 208 L175 172" />
+  </g>
+
+  <rect x="60" y="326" width="680" height="50" rx="6" fill="#1f4232"/>
+  <text x="400" y="348" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#fff8e8">Embedded for a fixed period: on site or in their channels</text>
+  <text x="400" y="366" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f3e6c4">same tools, same meetings, one shared goal and a weekly review</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d">
+  <title id="t">AI engineering pipeline example</title>
+  <desc id="d">Five boxes in a row, left to right: Sources, Retrieval, LLM with tools, Guardrails, API or UI. Below them a wide box labelled Evaluation harness connects back to the LLM and to a CI regression gate.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0f2418"/>
+    </marker>
+  </defs>
+  <rect width="800" height="400" fill="#dfe9e4"/>
+  <text x="400" y="36" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#0f2418">Retrieval-augmented LLM feature, tested on every release</text>
+
+  <g font-family="sans-serif" fill="#0f2418">
+    <rect x="15" y="110" width="130" height="80" rx="6" fill="#fff8e8" stroke="#0f2418" stroke-width="2"/>
+    <text x="80" y="142" text-anchor="middle" font-size="15" font-weight="bold">Sources</text>
+    <text x="80" y="164" text-anchor="middle" font-size="12">docs, tickets, DB</text>
+
+    <rect x="175" y="110" width="130" height="80" rx="6" fill="#fff8e8" stroke="#0f2418" stroke-width="2"/>
+    <text x="240" y="142" text-anchor="middle" font-size="15" font-weight="bold">Retrieval</text>
+    <text x="240" y="164" text-anchor="middle" font-size="12">chunk, embed, search</text>
+
+    <rect x="335" y="110" width="130" height="80" rx="6" fill="#f2b84b" stroke="#0f2418" stroke-width="2"/>
+    <text x="400" y="142" text-anchor="middle" font-size="15" font-weight="bold">LLM</text>
+    <text x="400" y="164" text-anchor="middle" font-size="12">model + tools (MCP)</text>
+
+    <rect x="495" y="110" width="130" height="80" rx="6" fill="#fff8e8" stroke="#0f2418" stroke-width="2"/>
+    <text x="560" y="142" text-anchor="middle" font-size="15" font-weight="bold">Guardrails</text>
+    <text x="560" y="164" text-anchor="middle" font-size="12">schema, policy checks</text>
+
+    <rect x="655" y="110" width="130" height="80" rx="6" fill="#fff8e8" stroke="#0f2418" stroke-width="2"/>
+    <text x="720" y="142" text-anchor="middle" font-size="15" font-weight="bold">API / UI</text>
+    <text x="720" y="164" text-anchor="middle" font-size="12">user sees the answer</text>
+  </g>
+
+  <g stroke="#0f2418" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="145" y1="150" x2="173" y2="150"/>
+    <line x1="305" y1="150" x2="333" y2="150"/>
+    <line x1="465" y1="150" x2="493" y2="150"/>
+    <line x1="625" y1="150" x2="653" y2="150"/>
+  </g>
+
+  <rect x="15" y="250" width="770" height="60" rx="6" fill="#1f4232"/>
+  <text x="400" y="276" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#fff8e8">Evaluation harness</text>
+  <text x="400" y="296" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#f3e6c4">golden test cases, metrics per release, regression gate in CI</text>
+
+  <g stroke="#6b4423" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#arrow)">
+    <line x1="400" y1="248" x2="400" y2="194"/>
+  </g>
+  <text x="412" y="226" font-family="sans-serif" font-size="12" fill="#6b4423">scores each change</text>
+
+  <text x="400" y="352" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f2418">Output: a feature that is measured, not just demonstrated.</text>
+</svg>
