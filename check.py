@@ -7,6 +7,7 @@
 - lists every open TODO
 Run: python3 check.py   (exit 1 on any failure)
 """
+
 import pathlib
 import re
 import sys
@@ -18,16 +19,33 @@ JS = [ROOT / "js" / "scenes.js"]
 
 # Names and details that must never appear on the public site.
 FORBIDDEN = [
-    r"Exxeta", r"Reply", r"Goldmarie", r"50Hertz", r"Accenture", r"Senacor",
-    r"Karlsruhe", r"\bKIT\b", r"Friedenstra", r"\+49", r"\+4917", r"17655",
-    r"Datamonkeys", r"Ventury", r"Mistral", r"Enpal", r"ML6",
-    r"nick\.reiter@hotmail", r"Machine Learning",
+    r"Exxeta",
+    r"Reply",
+    r"Goldmarie",
+    r"50Hertz",
+    r"Accenture",
+    r"Senacor",
+    r"Karlsruhe",
+    r"\bKIT\b",
+    r"Friedenstra",
+    r"\+49",
+    r"\+4917",
+    r"17655",
+    r"Datamonkeys",
+    r"Ventury",
+    r"Mistral",
+    r"Enpal",
+    r"ML6",
+    r"nick\.reiter@hotmail",
+    r"Machine Learning",
 ]
 
 failures = []
 
+
 def fail(msg):
     failures.append(msg)
+
 
 REF_RE = re.compile(r'(href|src)\s*=\s*"([^"]*)"')
 
@@ -42,14 +60,15 @@ for f in FILES:
         if target.startswith(("http://", "https://")):
             # external links are allowed only as <a href>
             tag_start = text.rfind("<", 0, m.start())
-            if not text[tag_start:tag_start + 2].lower() == "<a":
+            if not text[tag_start : tag_start + 2].lower() == "<a":
                 fail(f"{rel}: external {attr} loaded: {target}")
             continue
         path = target.split("#")[0].split("?")[0]
         if path and not (f.parent / path).exists():
             fail(f"{rel}: broken {attr}: {target}")
 
-    if re.search(r"<script[^>]+src=\"https?:", text) or re.search(r"<link[^>]+href=\"https?:", text):
+    external_asset = r"<script[^>]+src=\"https?:|<link[^>]+href=\"https?:"
+    if re.search(external_asset, text):
         fail(f"{rel}: external script or stylesheet")
 
     for pat in FORBIDDEN:
