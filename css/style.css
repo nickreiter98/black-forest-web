@@ -124,6 +124,9 @@ p { margin: 0 0 14px; }
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
 .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.block { margin-top: 36px; }
+.narrow { max-width: 760px; }
+.timeline { display: grid; gap: 22px; max-width: 760px; padding: 0; list-style: none; }
 .tags { font-family: var(--small); font-size: 20px; color: var(--timber); }
 .loot { margin: 0; padding-left: 20px; }
 .loot li { margin-bottom: 4px; }
@@ -171,11 +174,7 @@ p { margin: 0 0 14px; }
 .about-visual { position: relative; }
 .about-visual svg { width: 100%; height: auto; border: 4px solid var(--ink); box-shadow: 6px 6px 0 var(--ink); background: var(--mist); }
 
-/* ---------- services village ---------- */
-.house-card { text-align: left; }
-.house-card .icon { width: 110px; height: 96px; margin-bottom: 14px; }
-
-/* ---------- process: smokehouse ---------- */
+/* ---------- services and experience steps ---------- */
 .step { position: relative; }
 .step .num {
   display: inline-block;
@@ -185,33 +184,6 @@ p { margin: 0 0 14px; }
   color: var(--gold);
   padding: 6px 8px;
   margin-bottom: 12px;
-}
-
-/* ---------- cake ---------- */
-.cake { max-width: 560px; margin: 0 auto; }
-.layer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 62px;
-  padding: 8px 18px;
-  border: 4px solid var(--ink);
-  border-top: none;
-  font-family: var(--small);
-  font-size: 22px;
-  position: relative;
-}
-.layer:first-child { border-top: 4px solid var(--ink); }
-.layer.top { border-radius: 0; }
-.layer .tag { font-family: var(--body); font-size: 15px; font-weight: 700; }
-.layer.base { background: #3b2317; color: var(--paper); }
-.layer.sponge { background: #6b3d24; color: var(--paper); }
-.layer.kirsch { background: #7a1f2b; color: var(--paper); }
-.layer.cream { background: #fbf4e4; color: var(--ink); }
-.layer.top { background: #b3122d; color: var(--paper); }
-.cherry {
-  width: 14px; height: 14px; border-radius: 50%;
-  background: #e03a3a; border: 2px solid var(--ink); display: inline-block; margin-left: 4px;
 }
 
 /* ---------- cuckoo clock ---------- */
