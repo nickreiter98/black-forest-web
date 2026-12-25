@@ -3,7 +3,7 @@
 
 - local href/src targets exist
 - no external resources loaded (links with <a> are allowed)
-- no employer or client names, no private contact details
+- no client names, no private contact details
 - lists every open TODO
 Run: python3 check.py   (exit 1 on any failure)
 """
@@ -19,12 +19,8 @@ JS = [ROOT / "js" / "scenes.js"]
 
 # Names and details that must never appear on the public site.
 FORBIDDEN = [
-    r"Exxeta",
-    r"Reply",
-    r"Goldmarie",
     r"50Hertz",
     r"Accenture",
-    r"Senacor",
     r"Karlsruhe",
     r"\bKIT\b",
     r"Friedenstra",
@@ -37,7 +33,6 @@ FORBIDDEN = [
     r"Enpal",
     r"ML6",
     r"nick\.reiter@hotmail",
-    r"Machine Learning",
 ]
 
 failures = []

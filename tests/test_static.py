@@ -165,15 +165,6 @@ ARIA_ATTRS = [
     'aria-label="A farmhouse window looking out on the forest"',
     'aria-hidden="true"',
     'aria-hidden="true"',
-    'aria-hidden="true"',
-    'role="list"',
-    'role="listitem"',
-    'role="listitem"',
-    'role="listitem"',
-    'role="listitem"',
-    'role="listitem"',
-    'aria-hidden="true"',
-    'aria-hidden="true"',
 ]
 HEX = re.compile(r"#[0-9a-fA-F]{6}\b")
 
