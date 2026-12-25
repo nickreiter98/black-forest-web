@@ -232,9 +232,9 @@ def test_scene_viewbox_and_aspect_ratio_unchanged(site_root: Path) -> None:
 def test_scenes_have_more_detail_than_before(site_root: Path) -> None:
     scenes = _scenes(site_root)
     for name, _, before in SCENES.values():
-        assert (
-            scenes[name].elements > before * 1.5
-        ), f"{name} has {scenes[name].elements} elements, was {before}"
+        assert scenes[name].elements > before * 1.5, (
+            f"{name} has {scenes[name].elements} elements, was {before}"
+        )
 
 
 def test_scene_colours_come_from_existing_palette(site_root: Path) -> None:
