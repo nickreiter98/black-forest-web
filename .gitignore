@@ -5,4 +5,5 @@ __pycache__/
 .ruff_cache/
 test-results/
 playwright-report/
-.claude/
+.claude/*
+!.claude/skills/
