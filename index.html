@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nick Reiter · AI Engineer · Agentic AI &amp; Workflow Automation</title>
+<meta name="description" content="Nick Reiter, freelance AI engineer and consultant from the Black Forest, based in Berlin. Agentic AI and workflow automation, from proof of value to production.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' fill='%230f2418'/%3E%3Crect x='3' y='1' width='2' height='1' fill='%23e03a3a'/%3E%3Crect x='2' y='3' width='4' height='1' fill='%23e03a3a'/%3E%3Crect x='1' y='5' width='6' height='2' fill='%23e03a3a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Shared pixel sprite: firs, farmhouse, Bollenhut, figure, deer, owl -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="fir" viewBox="0 0 40 80">
+      <rect x="18" y="66" width="4" height="14" fill="#3b2317"/>
+      <polygon points="20,0 33,24 27,24 37,44 29,44 39,66 1,66 11,44 3,44 13,24 7,24" fill="currentColor"/>
+    </symbol>
+    <symbol id="house" viewBox="0 0 120 96">
+      <rect x="14" y="46" width="92" height="46" fill="#6b4423"/>
+      <rect x="14" y="46" width="92" height="4" fill="#3b2317"/>
+      <polygon points="0,50 60,8 120,50 106,54 60,26 14,54" fill="#2a1c10"/>
+      <rect x="24" y="58" width="20" height="18" fill="#f2b84b"/>
+      <rect x="76" y="58" width="20" height="18" fill="#f2b84b"/>
+      <rect x="33" y="58" width="2" height="18" fill="#6b4423"/>
+      <rect x="24" y="66" width="20" height="2" fill="#6b4423"/>
+      <rect x="85" y="58" width="2" height="18" fill="#6b4423"/>
+      <rect x="76" y="66" width="20" height="2" fill="#6b4423"/>
+      <rect x="52" y="70" width="16" height="22" fill="#1a1a14"/>
+    </symbol>
+    <symbol id="bollen" viewBox="0 0 60 40">
+      <ellipse cx="30" cy="30" rx="28" ry="6" fill="#1a1a14"/>
+      <path d="M14 30 Q14 4 30 4 Q46 4 46 30 Z" fill="#1a1a14"/>
+      <circle cx="14" cy="28" r="4" fill="#e03a3a"/>
+      <circle cx="30" cy="33" r="4" fill="#e03a3a"/>
+      <circle cx="46" cy="28" r="4" fill="#e03a3a"/>
+    </symbol>
+    <symbol id="figure" viewBox="0 0 40 90">
+      <polygon points="10,40 30,40 36,90 4,90" fill="#e03a3a"/>
+      <rect x="13" y="32" width="14" height="10" fill="#1a1a14"/>
+      <polygon points="12,44 28,44 30,56 10,56" fill="#fff8e8"/>
+      <circle cx="20" cy="22" r="7" fill="#f2c9a0"/>
+    </symbol>
+    <symbol id="deer" viewBox="0 -4 80 64">
+      <ellipse cx="36" cy="34" rx="22" ry="12" fill="#8a5a2b"/>
+      <rect x="18" y="40" width="4" height="18" fill="#6b4423"/>
+      <rect x="26" y="42" width="4" height="16" fill="#6b4423"/>
+      <rect x="46" y="42" width="4" height="16" fill="#6b4423"/>
+      <rect x="54" y="40" width="4" height="18" fill="#6b4423"/>
+      <polygon points="54,30 66,14 72,18 62,34" fill="#8a5a2b"/>
+      <rect x="66" y="10" width="8" height="8" fill="#8a5a2b"/>
+      <path d="M70 10 L66 0 M70 10 L76 2" stroke="#6b4423" stroke-width="2" fill="none"/>
+    </symbol>
+    <symbol id="owl" viewBox="0 0 24 24">
+      <polygon points="4,4 8,8 4,10" fill="#3b2317"/>
+      <polygon points="20,4 16,8 20,10" fill="#3b2317"/>
+      <ellipse cx="12" cy="14" rx="8" ry="8" fill="#6b4423"/>
+      <circle cx="9" cy="12" r="3" fill="#f2b84b"/>
+      <circle cx="15" cy="12" r="3" fill="#f2b84b"/>
+      <circle cx="9" cy="12" r="1" fill="#1a1a14"/>
+      <circle cx="15" cy="12" r="1" fill="#1a1a14"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Nick Reiter, home">
+      <svg viewBox="0 0 60 40" aria-hidden="true"><use href="#bollen"/></svg>
+      NICK REITER
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="lang" aria-label="Language">
+      <a href="index.html" aria-current="true">EN</a> · <a href="de/index.html" aria-current="false">DE</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO: mystic forest at dawn -->
+<section class="hero" aria-labelledby="h-hero">
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 1440 560" preserveAspectRatio="xMidYMax slice">
+      <circle cx="1080" cy="190" r="56" fill="#fff3c4" opacity=".9"/>
+      <polygon points="0,330 160,220 300,300 470,190 640,310 820,200 1000,300 1180,210 1440,320 1440,560 0,560" fill="#2e5a48"/>
+      <g class="fog"><rect x="-80" y="330" width="1600" height="70" rx="35" fill="#dfe9e4" opacity=".45"/></g>
+      <!-- back row -->
+      <use href="#fir" x="-10" y="360" width="60" height="120" color="#24513d"/>
+      <use href="#fir" x="50" y="350" width="50" height="110" color="#24513d"/>
+      <use href="#fir" x="110" y="366" width="56" height="112" color="#24513d"/>
+      <use href="#fir" x="330" y="352" width="64" height="124" color="#24513d"/>
+      <use href="#fir" x="400" y="368" width="50" height="104" color="#24513d"/>
+      <use href="#fir" x="470" y="350" width="60" height="122" color="#24513d"/>
+      <use href="#fir" x="560" y="362" width="52" height="110" color="#24513d"/>
+      <use href="#fir" x="760" y="356" width="60" height="118" color="#24513d"/>
+      <use href="#fir" x="840" y="370" width="50" height="104" color="#24513d"/>
+      <use href="#fir" x="920" y="352" width="66" height="128" color="#24513d"/>
+      <use href="#fir" x="1010" y="364" width="52" height="108" color="#24513d"/>
+      <use href="#fir" x="1260" y="356" width="62" height="120" color="#24513d"/>
+      <use href="#fir" x="1340" y="368" width="54" height="108" color="#24513d"/>
+      <use href="#fir" x="1400" y="350" width="60" height="122" color="#24513d"/>
+      <!-- houses -->
+      <use href="#house" x="170" y="400" width="150" height="120"/>
+      <use href="#house" x="1120" y="410" width="130" height="104"/>
+      <!-- deer -->
+      <use href="#deer" x="660" y="462" width="110" height="88"/>
+      <g class="fog slow"><rect x="-80" y="440" width="1600" height="60" rx="30" fill="#dfe9e4" opacity=".3"/></g>
+      <!-- front row -->
+      <use href="#fir" x="-20" y="470" width="90" height="180" color="#0f2418"/>
+      <use href="#fir" x="90" y="490" width="70" height="150" color="#0f2418"/>
+      <use href="#fir" x="300" y="478" width="84" height="170" color="#0f2418"/>
+      <use href="#fir" x="470" y="492" width="70" height="150" color="#0f2418"/>
+      <use href="#fir" x="600" y="480" width="86" height="172" color="#0f2418"/>
+      <use href="#fir" x="800" y="494" width="70" height="146" color="#0f2418"/>
+      <use href="#fir" x="1000" y="476" width="88" height="176" color="#0f2418"/>
+      <use href="#fir" x="1180" y="492" width="70" height="150" color="#0f2418"/>
+      <use href="#fir" x="1370" y="470" width="96" height="184" color="#0f2418"/>
+      <!-- woman in traditional dress with Bollenhut -->
+      <use href="#figure" x="860" y="400" width="64" height="144"/>
+      <use href="#bollen" x="866" y="399" width="52" height="35"/>
+    </svg>
+  </div>
+  <span class="firefly" style="left:12%;top:28%"></span>
+  <span class="firefly" style="left:38%;top:20%;animation-delay:-1s"></span>
+  <span class="firefly" style="left:58%;top:44%;animation-delay:-2s"></span>
+  <span class="firefly" style="left:78%;top:30%;animation-delay:-.5s"></span>
+  <span class="firefly" style="left:90%;top:58%;animation-delay:-1.6s"></span>
+  <div class="wrap">
+    <div class="card">
+      <p class="kicker">BLACK FOREST → BERLIN · AI ENGINEER</p>
+      <h1 id="h-hero">Handcrafted AI agents, precise as a cuckoo clock.</h1>
+      <p>I'm Nick Reiter, an AI engineer and consultant. I build agentic AI and workflow automation that starts as a proof of value and ends as a system your team actually uses.</p>
+      <div class="btn-row">
+        <a class="btn" href="#contact">Book a free first call ▶</a>
+        <a class="btn ghost" href="#services">See the services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT: the workshop -->
+<section class="section alt" id="about" aria-labelledby="h-about">
+  <div class="wrap grid-2">
+    <div>
+      <p class="kicker">THE WORKSHOP</p>
+      <h2 id="h-about">Built with Black Forest patience</h2>
+      <p>Good craft starts by understanding the material. I begin with the process itself: who does the work, where it breaks, what it costs. Then I build the smallest system that proves the value, and bring it into production with tests, staging and monitoring.</p>
+      <p>Years of data, business analysis and cloud work sit behind that, plus a Master's in Industrial Engineering from TU Berlin. I work as an AI engineer and consultant in Berlin and take on freelance projects on the side.</p>
+    </div>
+    <div class="about-visual">
+      <svg viewBox="0 0 600 400" role="img" aria-label="A farmhouse window looking out on the forest">
+        <rect width="600" height="400" fill="#bfe0d6"/>
+        <circle cx="470" cy="90" r="36" fill="#fff3c4"/>
+        <polygon points="0,220 120,140 220,200 340,120 470,210 600,150 600,400 0,400" fill="#2e5a48"/>
+        <use href="#fir" x="30" y="170" width="70" height="140" color="#24513d"/>
+        <use href="#fir" x="140" y="200" width="60" height="120" color="#24513d"/>
+        <use href="#fir" x="400" y="180" width="70" height="140" color="#24513d"/>
+        <use href="#house" x="236" y="236" width="150" height="120"/>
+        <rect x="0" y="330" width="600" height="70" fill="#0f2418"/>
+        <rect x="0" y="0" width="600" height="20" fill="#6b4423"/>
+        <rect x="0" y="380" width="600" height="20" fill="#3b2317"/>
+        <rect x="0" y="0" width="20" height="400" fill="#6b4423"/>
+        <rect x="580" y="0" width="20" height="400" fill="#6b4423"/>
+        <rect x="292" y="20" width="16" height="360" fill="#6b4423"/>
+        <rect x="20" y="200" width="560" height="14" fill="#6b4423"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES: the village -->
+<section class="section" id="services" aria-labelledby="h-services">
+  <div class="wrap">
+    <p class="kicker">THE VILLAGE</p>
+    <h2 id="h-services">Three trades, one workshop</h2>
+    <div class="grid-3" style="margin-top:36px">
+      <article class="card house-card">
+        <svg class="icon" viewBox="0 0 120 96" aria-hidden="true">
+          <use href="#house"/>
+          <circle cx="60" cy="30" r="10" fill="#fff8e8" stroke="#1a1a14" stroke-width="2"/>
+          <line x1="60" y1="30" x2="60" y2="24" stroke="#1a1a14" stroke-width="2"/>
+          <line x1="60" y1="30" x2="65" y2="30" stroke="#1a1a14" stroke-width="2"/>
+        </svg>
+        <h3>Workflow automation</h3>
+        <p>Repetitive processes turned into reliable pipelines: document handling, reporting, data sync and approvals, built with n8n, APIs and code, and tested before it runs live.</p>
+        <p class="tags">n8n · APIs · Python · Docker</p>
+      </article>
+      <article class="card house-card">
+        <svg class="icon" viewBox="0 0 120 96" aria-hidden="true">
+          <use href="#house"/>
+          <circle cx="60" cy="30" r="10" fill="#fff8e8" stroke="#1a1a14" stroke-width="2"/>
+          <line x1="60" y1="20" x2="60" y2="40" stroke="#1a1a14" stroke-width="2"/>
+          <line x1="50" y1="30" x2="70" y2="30" stroke="#1a1a14" stroke-width="2"/>
+        </svg>
+        <h3>Agentic AI systems</h3>
+        <p>Agents that plan, call tools and check their own work. RAG over your documents with retrieval you can measure, guardrails, and human review where it matters. Connected via MCP.</p>
+        <p class="tags">LangChain · LlamaIndex · RAG · MCP</p>
+      </article>
+      <article class="card house-card">
+        <svg class="icon" viewBox="0 0 120 96" aria-hidden="true">
+          <use href="#house"/>
+          <rect x="42" y="26" width="36" height="14" fill="#e03a3a" stroke="#1a1a14" stroke-width="2"/>
+          <text x="60" y="37" font-size="9" text-anchor="middle" fill="#fff8e8" font-family="monospace">INN</text>
+        </svg>
+        <h3>AI consulting</h3>
+        <p>Discovery workshops, use-case selection and business cases with a clear return. I help decide what is worth building at all, and then who builds it.</p>
+        <p class="tags">Discovery · Business case · ROI · Roadmap</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS: the smokehouse -->
+<section class="section alt" id="process" aria-labelledby="h-process">
+  <div class="wrap">
+    <p class="kicker">THE SMOKEHOUSE</p>
+    <h2 id="h-process">Slow process, reliable result</h2>
+    <p style="margin-top:14px;max-width:720px">Like a good ham, the result depends on patience and the right steps in order.</p>
+    <div class="grid-4" style="margin-top:36px">
+      <div class="card step">
+        <span class="num">01</span>
+        <h3>Understand</h3>
+        <p>Map the process, the people and the numbers. Where does the time actually go?</p>
+      </div>
+      <div class="card step">
+        <span class="num">02</span>
+        <h3>Prove</h3>
+        <p>A small agent or workflow on real cases, measured against a success metric you agree on.</p>
+      </div>
+      <div class="card step">
+        <span class="num">03</span>
+        <h3>Build</h3>
+        <p>Production code with tests, CI/CD, staging and clear ownership.</p>
+      </div>
+      <div class="card step">
+        <span class="num">04</span>
+        <h3>Run</h3>
+        <p>Monitoring, feedback loops and a clean handover, so the value keeps coming after launch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK: the forest path -->
+<section class="section" id="work" aria-labelledby="h-work">
+  <div class="wrap">
+    <p class="kicker">THE FOREST PATH</p>
+    <h2 id="h-work">Selected work</h2>
+    <p style="margin-top:14px;max-width:720px">Client names are left out. Work done as an employee is shown as experience.</p>
+    <div class="grid-3" style="margin-top:36px">
+      <article class="card">
+        <p class="tags">EXPERIENCE · ENTERPRISE CLIENT</p>
+        <h3>Contract compliance checker</h3>
+        <p>An AI application that checks contracts against business and regulatory requirements. Retrieval, an evaluation framework and agentic orchestration, built to production standard with CI/CD and automated tests.</p>
+        <p class="tags">Python · Azure · LlamaIndex · Django</p>
+      </article>
+      <article class="card">
+        <p class="tags">SIDE PROJECT</p>
+        <h3>Ticket resolution assistant</h3>
+        <p>Agentic RAG over historical tickets. New issues pull similar solved cases from a vector knowledge base and get structured suggestions.</p>
+        <p class="tags">Python · Azure · LangChain · Pinecone</p>
+      </article>
+      <article class="card">
+        <p class="tags">RESEARCH PROJECT</p>
+        <h3>Process-to-plan planner</h3>
+        <p>An LLM planner that reads BPMN process models and turns them into executable action plans, with MCP connectors to external systems.</p>
+        <p class="tags">Python · LangChain · OpenAI · MCP</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS: the Black Forest cake -->
+<section class="section alt" id="skills" aria-labelledby="h-skills">
+  <div class="wrap">
+    <p class="kicker">THE CAKE</p>
+    <h2 id="h-skills">Black Forest cake, layer by layer</h2>
+    <p style="margin-top:14px;max-width:720px">Each layer is part of what I bring, from the base up. Cherries mark the LLM layer.</p>
+    <div class="cake" style="margin-top:36px" role="list">
+      <div class="layer top" role="listitem"><span class="tag">Business value</span><span>ROI, the cherry on top</span></div>
+      <div class="layer cream" role="listitem"><span class="tag">Agents &amp; orchestration</span><span>LangChain · MCP · multi-agent</span></div>
+      <div class="layer kirsch" role="listitem"><span class="tag">LLMs &amp; RAG</span><span><span class="cherry"></span><span class="cherry"></span><span class="cherry"></span></span></div>
+      <div class="layer sponge" role="listitem"><span class="tag">Data &amp; ETL</span><span>Databricks/Spark · pipelines · Python</span></div>
+      <div class="layer base" role="listitem"><span class="tag">Cloud &amp; DevOps</span><span>Azure · AWS · Docker · Terraform · CI/CD</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PANTRY: certificates and languages -->
+<section class="section" id="pantry" aria-labelledby="h-pantry">
+  <div class="wrap grid-2">
+    <div class="card">
+      <p class="kicker">THE PANTRY</p>
+      <h2 id="h-pantry" style="font-size:18px">Certificates</h2>
+      <div class="pantry-item" style="margin-bottom:10px"><span class="dot"></span><span>HashiCorp Certified: Terraform Associate (01/2026)</span></div>
+      <div class="pantry-item" style="margin-bottom:10px"><span class="dot"></span><span>Microsoft Azure Developer Associate AZ-204 (04/2025)</span></div>
+      <div class="pantry-item" style="margin-bottom:10px"><span class="dot"></span><span>Databricks Certified Associate Developer for Apache Spark (03/2025)</span></div>
+      <div class="pantry-item"><span class="dot"></span><span>ITIL Foundation (10/2022)</span></div>
+    </div>
+    <div class="card">
+      <p class="kicker">&nbsp;</p>
+      <h2 style="font-size:18px">Languages</h2>
+      <div class="pantry-item" style="margin-bottom:10px"><span class="dot"></span><span>German: native</span></div>
+      <div class="pantry-item" style="margin-bottom:10px"><span class="dot"></span><span>English: business fluent</span></div>
+      <div class="pantry-item"><span class="dot"></span><span>French: fluent</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT: the farmhouse at dusk -->
+<section class="section contact-scene" id="contact" aria-labelledby="h-contact">
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice">
+      <circle cx="1240" cy="70" r="34" fill="#fff3c4"/>
+      <use href="#house" x="90" y="110" width="160" height="128"/>
+      <rect x="1190" y="120" width="8" height="180" fill="#3b2317"/>
+      <use href="#owl" x="1172" y="84" width="40" height="40"/>
+      <use href="#fir" x="-10" y="150" width="70" height="150" color="#0f2418"/>
+      <use href="#fir" x="1320" y="140" width="80" height="160" color="#0f2418"/>
+      <rect x="0" y="270" width="1440" height="30" fill="#0f2418"/>
+    </svg>
+  </div>
+  <div class="wrap contact-inner">
+    <div class="card">
+      <p class="kicker">THE FARMHOUSE AT DUSK</p>
+      <h2 id="h-contact" style="color:var(--ink)">Let's build something</h2>
+      <p>Open to AI engineering and consulting projects. Tell me which process you want to automate. The first conversation is free.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://www.linkedin.com/in/nick-reiter/" target="_blank" rel="noopener">LinkedIn ▶</a>
+        <a class="btn ghost" href="#contact">Email ✉</a>
+      </div>
+      <p style="margin-top:14px"><span class="todo">TODO: public contact email, not yet set</span></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <p>© Nick Reiter · Made in the Black Forest, built in Berlin</p>
+    </div>
+    <div>
+      <p><a href="https://www.linkedin.com/in/nick-reiter/" target="_blank" rel="noopener">LinkedIn</a> · <a href="imprint.html">Imprint</a> · <a href="privacy.html">Privacy</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Cuckoo clock showing real time; the bird pops out at Contact -->
+<div class="cuckoo" id="cuckoo" aria-hidden="true">
+  <svg viewBox="0 0 104 130">
+    <polygon points="52,2 96,30 8,30" fill="#6b4423" stroke="#1a1a14" stroke-width="3"/>
+    <rect x="14" y="30" width="76" height="84" fill="#8a5a2b" stroke="#1a1a14" stroke-width="3"/>
+    <rect x="40" y="34" width="24" height="26" fill="#1a1a14"/>
+    <g class="bird">
+      <polygon points="46,50 52,42 58,50 58,56 46,56" fill="#f2b84b" stroke="#1a1a14" stroke-width="1.5"/>
+    </g>
+    <circle cx="52" cy="78" r="20" fill="#fff8e8" stroke="#1a1a14" stroke-width="2"/>
+    <line id="hh" x1="52" y1="78" x2="52" y2="68" stroke="#1a1a14" stroke-width="2.5" stroke-linecap="square"/>
+    <line id="mh" x1="52" y1="78" x2="52" y2="62" stroke="#1a1a14" stroke-width="1.5" stroke-linecap="square"/>
+    <g class="pendulum">
+      <line x1="52" y1="64" x2="52" y2="112" stroke="#1a1a14" stroke-width="2"/>
+      <circle cx="52" cy="114" r="5" fill="#f2b84b" stroke="#1a1a14" stroke-width="2"/>
+    </g>
+  </svg>
+</div>
+
+<script src="js/scenes.js"></script>
+</body>
+</html>
